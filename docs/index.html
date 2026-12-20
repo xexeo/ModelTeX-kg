@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>modeltex-kg — Knowledge Graphs (W3C RDF / RDF-star &amp; Labeled Property Graphs) for LaTeX &amp; TikZ</title>
+  <meta name="description" content="Knowledge Graph diagrams in two profiles — W3C RDF 1.1/RDF-star and Labeled Property Graphs (LPG / Neo4j Arrows / ISO GQL) — for LaTeX and TikZ over modeltex-base (OMG DD 1.1).">
+  <meta name="author" content="Geraldo Xexéo">
+  <link rel="alternate" hreflang="en" href="https://xexeo.github.io/ModelTeX-kg/">
+  <link rel="alternate" hreflang="pt-BR" href="https://xexeo.github.io/ModelTeX-kg/pt/">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="nav-brand" href="./">
+        <img src="favicon.svg" alt="modeltex-kg icon">
+        <span>ModelTeX<span class="suffix">-kg</span></span>
+      </a>
+      <nav class="nav-links">
+        <a href="#overview">Overview</a>
+        <a href="#quickref">Quick Reference</a>
+        <a href="#references">References</a>
+        <a href="https://github.com/xexeo/ModelTeX-kg">GitHub</a>
+        <a class="nav-hub" href="https://xexeo.github.io/ModelTeX/">ModelTeX</a>
+        <span class="lang-switch" aria-label="Language">
+          <a href="./" aria-current="page"><span class="flag flag-us"></span>EN</a>
+          <a href="pt/"><span class="flag flag-br"></span>PT-BR</a>
+        </span>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-logo-wrap"><img class="hero-logo" src="logo.svg" alt="modeltex-kg logo"></div>
+        <div class="badges">
+          <span class="badge">In development · v0.1.0-dev</span>
+          <span class="badge">OMG DD 1.1 · modeltex-base</span>
+          <span class="badge">W3C RDF / RDF-star · LPG / ISO GQL</span>
+          <span class="badge">pdfLaTeX &amp; LuaLaTeX</span>
+        </div>
+        <h1>Knowledge graphs (RDF &amp; LPG) in LaTeX &amp; TikZ</h1>
+        <p class="lead">Draw instance-level Knowledge Graphs in both canonical visual paradigms — <strong>W3C RDF 1.1 / RDF-star</strong> (IRI ovals, literal boxes, blank nodes, named graphs) and <strong>Labeled Property Graphs</strong> (Neo4j Arrows / ISO/IEC 39075 GQL circles with <code>:Label</code> and <code>{key: value}</code> properties) — over <code>modeltex-base</code> (OMG DD 1.1).</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://github.com/xexeo/ModelTeX-kg">GitHub</a>
+          <a class="btn btn-secondary" href="#overview">Manual (soon)</a>
+          <a class="btn btn-secondary" href="#quickref">Quick Reference</a>
+          <a class="btn btn-secondary" href="https://xexeo.github.io/ModelTeX/">ModelTeX</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" id="overview">
+      <div class="wrap">
+        <h2 class="sec-title">Planned Architecture &amp; Two Canonical Profiles</h2>
+        <p class="sec-sub">Currently in active implementation following the ModelTeX literate programming standard (<code>modeltex-kg.dtx</code>).</p>
+        <div class="cards-3">
+          <article class="card">
+            <span class="pill-tag">W3C RDF 1.1 / RDF-star</span>
+            <h3>IRIs, Literals, Blank Nodes &amp; Named Graphs</h3>
+            <p>Oval IRI resources, rectangular typed/tagged literals, small blank-node circles, directed predicate arcs, dashed Named Graphs, and RDF-star quoted-triple metadata.</p>
+          </article>
+          <article class="card">
+            <span class="pill-tag">Labeled Property Graphs</span>
+            <h3>Neo4j Arrows &amp; ISO/IEC 39075 GQL</h3>
+            <p>Labeled entity nodes with <code>:Label</code> headers and <code>{k: v}</code> property compartments, plus directed typed relationships carrying inline edge properties.</p>
+          </article>
+          <article class="card">
+            <span class="pill-tag">OMG DD 1.1</span>
+            <h3>Print-Ready Monochrome &amp; Verification</h3>
+            <p>Built on <code>modeltex-base</code> with local/global styling, pure black-and-white <code>[monochrome]</code> mode, and dual-engine tests.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="quickref">
+      <div class="wrap">
+        <h2 class="sec-title">Quick Reference (Planned API)</h2>
+        <p class="sec-sub">Environment: <code>\begin{kgdiagram}[options] ... \end{kgdiagram}</code>. Final command reference and compiled examples will be published with <code>v0.1.0</code>.</p>
+      </div>
+    </section>
+
+    <section class="alt" id="references">
+      <div class="wrap">
+        <h2 class="sec-title">References, Standards &amp; Tools</h2>
+        <p class="sec-sub">Open specifications, survey literature, and graph-drawing tools referenced by <code>modeltex-kg</code>.</p>
+        <ul>
+          <li><a href="https://www.w3.org/TR/rdf11-concepts/" target="_blank" rel="noopener">W3C RDF 1.1 Concepts and Abstract Syntax (W3C Recommendation)</a></li>
+          <li><a href="https://www.w3.org/TR/rdf12-concepts/" target="_blank" rel="noopener">W3C RDF 1.2 Concepts and Abstract Syntax (RDF-star)</a></li>
+          <li><a href="https://doi.org/10.1145/3447772" target="_blank" rel="noopener">Hogan, A., et al. (2021). Knowledge Graphs. ACM Computing Surveys, 54(4), 1–37 (DOI: 10.1145/3447772)</a></li>
+          <li><a href="https://www.iso.org/standard/76120.html" target="_blank" rel="noopener">ISO/IEC 39075:2024 — Information technology — Database languages — GQL</a></li>
+          <li><a href="https://arrows.app/" target="_blank" rel="noopener">Arrows.app (Neo4j) — Labeled Property Graph Diagramming Tool</a></li>
+          <li><a href="https://www.omg.org/spec/DD/1.1/" target="_blank" rel="noopener">OMG Diagram Definition (DD) 1.1 Specification</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://xexeo.github.io/assets/header.js" defer></script>
+  <script src="https://xexeo.github.io/ModelTeX/assets/modeltex-chrome.js" defer></script>
+  <script src="https://xexeo.github.io/assets/footer.js" defer></script>
+</body>
+</html>

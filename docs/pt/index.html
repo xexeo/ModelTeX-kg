@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>modeltex-kg — Grafos de Conhecimento (W3C RDF / RDF-star e Grafos de Propriedades Rotulados) em LaTeX e TikZ</title>
+  <meta name="description" content="Diagramas de Grafos de Conhecimento em dois perfis — W3C RDF 1.1/RDF-star e Labeled Property Graphs (LPG / Neo4j Arrows / ISO GQL) — em LaTeX e TikZ sobre modeltex-base (OMG DD 1.1).">
+  <meta name="author" content="Geraldo Xexéo">
+  <link rel="alternate" hreflang="en" href="https://xexeo.github.io/ModelTeX-kg/">
+  <link rel="alternate" hreflang="pt-BR" href="https://xexeo.github.io/ModelTeX-kg/pt/">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="nav-brand" href="./">
+        <img src="../favicon.svg" alt="Ícone modeltex-kg">
+        <span>ModelTeX<span class="suffix">-kg</span></span>
+      </a>
+      <nav class="nav-links">
+        <a href="#overview">Visão Geral</a>
+        <a href="#quickref">Referência Rápida</a>
+        <a href="#references">Referências</a>
+        <a href="https://github.com/xexeo/ModelTeX-kg">GitHub</a>
+        <a class="nav-hub" href="https://xexeo.github.io/ModelTeX/pt/">ModelTeX</a>
+        <span class="lang-switch" aria-label="Idioma">
+          <a href="../"><span class="flag flag-us"></span>EN</a>
+          <a href="./" aria-current="page"><span class="flag flag-br"></span>PT-BR</a>
+        </span>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-logo-wrap"><img class="hero-logo" src="../logo.svg" alt="Logo modeltex-kg"></div>
+        <div class="badges">
+          <span class="badge">Em desenvolvimento · v0.1.0-dev</span>
+          <span class="badge">OMG DD 1.1 · modeltex-base</span>
+          <span class="badge">W3C RDF / RDF-star · LPG / ISO GQL</span>
+          <span class="badge">pdfLaTeX e LuaLaTeX</span>
+        </div>
+        <h1>Grafos de conhecimento (RDF e LPG) em LaTeX e TikZ</h1>
+        <p class="lead">Desenhe Grafos de Conhecimento em ambos os paradigmas visuais canônicos — <strong>W3C RDF 1.1 / RDF-star</strong> (ovais de IRI, caixas de literais, nós anônimos, grafos nomeados) e <strong>Labeled Property Graphs</strong> (Neo4j Arrows / ISO/IEC 39075 GQL com <code>:Rótulo</code> e propriedades <code>{chave: valor}</code>) — sobre <code>modeltex-base</code> (OMG DD 1.1).</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://github.com/xexeo/ModelTeX-kg">GitHub</a>
+          <a class="btn btn-secondary" href="#overview">Manual (em breve)</a>
+          <a class="btn btn-secondary" href="#quickref">Referência rápida</a>
+          <a class="btn btn-secondary" href="https://xexeo.github.io/ModelTeX/pt/">ModelTeX</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" id="overview">
+      <div class="wrap">
+        <h2 class="sec-title">Arquitetura e Dois Perfis Canônicos Planejados</h2>
+        <p class="sec-sub">Em implementação ativa segundo o padrão de programação literária da família ModelTeX (<code>modeltex-kg.dtx</code>).</p>
+        <div class="cards-3">
+          <article class="card">
+            <span class="pill-tag">W3C RDF 1.1 / RDF-star</span>
+            <h3>IRIs, Literais, Nós Anônimos e Grafos Nomeados</h3>
+            <p>Recursos IRI em ovais, literais tipados em retângulos, nós anônimos circulares, predicados direcionados, Grafos Nomeados tracejados e anotações RDF-star.</p>
+          </article>
+          <article class="card">
+            <span class="pill-tag">Labeled Property Graphs</span>
+            <h3>Neo4j Arrows e ISO/IEC 39075 GQL</h3>
+            <p>Nós rotulados com cabeçalhos <code>:Label</code> e propriedades <code>{k: v}</code>, além de relacionamentos direcionados tipados com propriedades de aresta.</p>
+          </article>
+          <article class="card">
+            <span class="pill-tag">OMG DD 1.1</span>
+            <h3>Modo Monocromático e Verificação</h3>
+            <p>Construído sobre <code>modeltex-base</code> com personalização local/global, modo estritamente P&amp;B <code>[monochrome]</code> e testes em pdfLaTeX e LuaLaTeX.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="quickref">
+      <div class="wrap">
+        <h2 class="sec-title">Referência Rápida (API Planejada)</h2>
+        <p class="sec-sub">Ambiente: <code>\begin{kgdiagram}[opções] ... \end{kgdiagram}</code>. A referência completa de comandos e os exemplos compilados serão publicados na <code>v0.1.0</code>.</p>
+      </div>
+    </section>
+
+    <section class="alt" id="references">
+      <div class="wrap">
+        <h2 class="sec-title">Referências, Padrões e Ferramentas</h2>
+        <p class="sec-sub">Especificações abertas, literatura de referência e ferramentas de desenho de grafos ligadas ao <code>modeltex-kg</code>.</p>
+        <ul>
+          <li><a href="https://www.w3.org/TR/rdf11-concepts/" target="_blank" rel="noopener">W3C RDF 1.1 Concepts and Abstract Syntax (Recomendação W3C)</a></li>
+          <li><a href="https://www.w3.org/TR/rdf12-concepts/" target="_blank" rel="noopener">W3C RDF 1.2 Concepts and Abstract Syntax (RDF-star)</a></li>
+          <li><a href="https://doi.org/10.1145/3447772" target="_blank" rel="noopener">Hogan, A., et al. (2021). Knowledge Graphs. ACM Computing Surveys, 54(4), 1–37 (DOI: 10.1145/3447772)</a></li>
+          <li><a href="https://www.iso.org/standard/76120.html" target="_blank" rel="noopener">ISO/IEC 39075:2024 — Information technology — Database languages — GQL</a></li>
+          <li><a href="https://arrows.app/" target="_blank" rel="noopener">Arrows.app (Neo4j) — Ferramenta de Diagramação de Grafos de Propriedades</a></li>
+          <li><a href="https://www.omg.org/spec/DD/1.1/" target="_blank" rel="noopener">OMG Diagram Definition (DD) 1.1 Specification</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://xexeo.github.io/assets/header.js" defer></script>
+  <script src="https://xexeo.github.io/ModelTeX/assets/modeltex-chrome.js" defer></script>
+  <script src="https://xexeo.github.io/assets/footer.js" defer></script>
+</body>
+</html>
